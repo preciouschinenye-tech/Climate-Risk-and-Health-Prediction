@@ -5,7 +5,7 @@ Five models are compared with **grouped cross-validation** (each village is kept
 > The project-description file in the supplied archive was empty, so the work follows the assignment steps communicated separately. The supplied data dictionary describes extra satellite climate variables (rainfall, temperature, vegetation, elevation, slope), but their values are not in the supplied train/test CSV files. They were not used and no missing measurements were invented.
 ## Repository structure
 ```
-Group_61_Climate_Risk_Capstone/
+Climate_Risk_Capstone (Group 61)/
 ├── Group_61_Climate_Risk_Capstone_Project.ipynb   # the completed notebook
 ├── README.md
 ├── data/
