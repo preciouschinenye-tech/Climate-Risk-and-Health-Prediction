@@ -74,3 +74,22 @@ The two tuned models are practically equal. Every score is measured on villages 
 - The model predicts the supplied label. It does not establish climate causation.
 
 ## Run the notebook
+Anaconda users already have the libraries. Otherwise install them:
+```bash
+pip install -r requirements.txt
+```
+Start Jupyter from the project folder:
+```bash
+jupyter notebook Group_61_Climate_Risk_Capstone_Project.ipynb
+```
+Run the cells from top to bottom (Kernel → Restart & Run All). The grid search takes about a minute. Scores can differ very slightly with other library versions, and running the notebook rewrites the files in `outputs/`.
+
+## Limitations
+- The project-description file was empty.
+- The formal definition of `is_climate_sensitive` was not supplied.
+- The additional climate feature values described in the data dictionary were not supplied.
+- Only 39 training villages are available, so the validation scores carry some uncertainty.
+- The model is better at finding class 1 than class 0.
+- Feature importance and observed patterns are associations and do not prove causation.
+- The test file has no labels, so test accuracy cannot be calculated.
+- This is an educational modelling exercise, not a validated climate-health decision-support system.
