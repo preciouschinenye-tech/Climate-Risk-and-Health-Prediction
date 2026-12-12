@@ -17,10 +17,6 @@ Group_61_Climate_Risk_Capstone/
 ├── outputs/
 │   ├── Climate_Test_Predictions.csv               # predicted class and probability for each test record
 │   └── project_summary.json                       # short summary of the run
-└── documentation/
-    ├── Python_Code_Explanation_Report.docx
-    ├── Python_Code_Explanation_Report.pdf
-    └── GitHub_Submission_URL_Template.docx
 ```
 
 ## Dataset
