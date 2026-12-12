@@ -8,7 +8,6 @@ Five models are compared with **grouped cross-validation** (each village is kept
 Group_61_Climate_Risk_Capstone/
 ├── Group_61_Climate_Risk_Capstone_Project.ipynb   # the completed notebook
 ├── README.md
-├── requirements.txt                               # Python libraries needed
 ├── data/
 │   ├── Climate_train.csv                          # labelled training records (3,146 rows)
 │   ├── Climate_test.csv                           # records to predict (1,030 rows)
