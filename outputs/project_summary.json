@@ -1,0 +1,24 @@
+{
+  "training_rows": 3146,
+  "test_rows": 1030,
+  "prediction_rows": 1030,
+  "selected_model": "Gradient Boosting (tuned)",
+  "selected_settings": {
+    "classifier__learning_rate": 0.05,
+    "classifier__max_depth": 3,
+    "classifier__n_estimators": 100
+  },
+  "prediction_class_counts": {
+    "1": 727,
+    "0": 303
+  },
+  "grouped_cv_scores": {
+    "Accuracy": 0.745,
+    "Balanced accuracy": 0.704,
+    "Precision": 0.783,
+    "Recall": 0.841,
+    "F1-score": 0.811,
+    "ROC-AUC": 0.819,
+    "PR-AUC": 0.889
+  }
+}
